@@ -1,0 +1,77 @@
+.platinum {
+    color: #e7ecef;
+}
+
+.dusk-blue {
+    color: #274c77;
+}
+
+.steel-blue {
+    color: #6096BA;
+}
+
+.icy-blue {
+    color: #A3CEF1;
+}
+
+.grey-olive {
+    color: #8B8C89;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    background-color: #e7ecef;
+    margin: 0;
+    height: 100%;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0em 4em;
+}
+
+.title {
+    font-weight: 600;
+    font-size: 2em;
+}
+
+.logo {
+    width: 200px;
+    height: 200px;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 2em;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+section {
+    margin: 0em 4em;
+    flex: 1;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #8B8C89;
+    padding: 4em;
+    font-weight: 600;
+}
