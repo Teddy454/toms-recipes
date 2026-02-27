@@ -102,6 +102,12 @@ a {
     display: flex;
     justify-content: center;
     align-items: center;
+    background-color: #A3CEF1; 
+}
+
+.recipe-item:hover {
+    background-color: #e7ecef;
+    background-image: url("../images/logo-removed.png");
 }
 
 /* Content section styling - individual recipe pages */
